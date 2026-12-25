@@ -1,0 +1,9 @@
+[project]
+name = "hello-python"
+version = "0.1.0"
+description = "The finished project from this video"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "rich>=15.0.0",
+]

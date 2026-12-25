@@ -1,0 +1,14 @@
+# Made again on your computer, so not stored here
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Clutter
+.DS_Store

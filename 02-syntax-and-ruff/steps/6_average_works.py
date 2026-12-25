@@ -1,0 +1,11 @@
+def average_rating(ratings):
+    total = sum(ratings)
+    count = len(ratings)
+    # no ratings yet
+    if count == 0 or total == 0:
+        return None
+    return total / count
+
+
+scores = [5, 4, 3]
+print("Average:", average_rating(scores))
